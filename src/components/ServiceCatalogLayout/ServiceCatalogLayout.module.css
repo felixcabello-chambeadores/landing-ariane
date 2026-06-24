@@ -1,0 +1,148 @@
+.catalogSection {
+  padding: 120px 0 80px 0; /* Offset for fixed header */
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 1100px;
+}
+
+/* Intro Section */
+.introSection {
+  margin-bottom: 5rem;
+}
+
+.subheading {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.mainTitle {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin-bottom: 2rem;
+}
+
+.introText {
+  color: #dddddd;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 1000px;
+  white-space: pre-wrap;
+}
+
+/* Catalog List */
+.catalogList {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem; /* Spacing between items */
+}
+
+/* Individual Item */
+.catalogItem {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Subtle separator above each item */
+  padding-top: 3rem;
+  gap: 2rem;
+}
+
+/* First item shouldn't have a top border since there's already a divider above */
+.catalogItem:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+@media (min-width: 768px) {
+  .catalogItem {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}
+
+/* Text Content (Left side) */
+.textContent {
+  flex: 1;
+  max-width: 600px;
+}
+
+.itemTitle {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.specsList {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  color: #cccccc;
+}
+
+.specsList li {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.itemDescription {
+  color: #cccccc;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Image Content (Right side) */
+.imageContent {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .imageContent {
+    width: 350px; /* Fixed width for the image box on desktop */
+  }
+}
+
+.imageBox {
+  background-color: #1a1a1a; /* Dark box framing the image */
+  padding: 1.5rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.itemImage {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+/* Disclaimer Box */
+.disclaimerBox {
+  margin-top: 5rem;
+  background-color: #1a1a1a;
+  padding: 1.5rem 2rem;
+  border-radius: 4px;
+}
+
+.disclaimerText {
+  color: #888888;
+  font-size: 1rem;
+  margin: 0;
+}

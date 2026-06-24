@@ -1,0 +1,48 @@
+.showcase {
+  padding: 4rem 0;
+  background-color: var(--bg-color);
+}
+
+.showcaseContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.7s ease;
+}
+
+.imageWrapper:hover .image {
+  transform: scale(1.02);
+}
+
+.logoWatermark {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  letter-spacing: 2px;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .logoWatermark {
+    top: 1rem;
+    left: 1rem;
+    font-size: 1.2rem;
+  }
+}

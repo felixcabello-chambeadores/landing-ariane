@@ -1,0 +1,142 @@
+.footer {
+  background-color: #080808;
+  padding-top: 5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  gap: 4rem;
+  padding-bottom: 4rem;
+}
+
+@media (max-width: 991px) {
+  .footerContent {
+    flex-direction: column;
+    gap: 4rem;
+    text-align: center;
+  }
+}
+
+/* Left Column */
+.brandCol {
+  flex: 1;
+  max-width: 450px;
+}
+
+@media (max-width: 991px) {
+  .brandCol {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  gap: 0.2rem;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.logoIcon {
+  font-size: 1.8rem;
+  transform: rotate(90deg);
+  display: inline-block;
+  color: var(--text-secondary);
+}
+
+.logoSubtext {
+  position: absolute;
+  bottom: -12px;
+  left: 2rem;
+  font-size: 0.65rem;
+  letter-spacing: 6px;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+@media (max-width: 991px) {
+  .logoSubtext {
+    left: 50%;
+    transform: translateX(-40%);
+  }
+}
+
+.description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-top: 2rem;
+}
+
+/* Center Column */
+.certCol {
+  flex: 0 0 250px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.certLogo {
+  width: 130px;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  padding: 0.5rem;
+  background: black; /* To match the aesthetic if image background varies */
+}
+
+/* Right Column */
+.linksCol {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 991px) {
+  .linksCol {
+    justify-content: center;
+  }
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+@media (max-width: 991px) {
+  .linkList {
+    align-items: center;
+  }
+}
+
+.link {
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color var(--transition-speed) ease;
+}
+
+.link:hover {
+  color: var(--text-secondary);
+}
+
+/* Copyright Bar */
+.copyrightBar {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 1.5rem 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}

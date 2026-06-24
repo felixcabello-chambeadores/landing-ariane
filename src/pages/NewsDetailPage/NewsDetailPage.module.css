@@ -1,0 +1,59 @@
+.detailSection {
+  padding: 120px 0 80px 0; /* Extra padding for fixed header */
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.paragraph {
+  color: #cccccc;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 4rem;
+  text-align: left;
+}
+
+.imageWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.detailImage {
+  max-width: 100%;
+  height: auto;
+  max-height: 600px; /* Limit height so it doesn't get too large on big screens */
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.backLinkContainer {
+  margin-top: 2rem;
+}
+
+.backBtn {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: opacity 0.2s ease;
+}
+
+.backBtn:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
